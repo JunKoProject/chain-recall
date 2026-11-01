@@ -1,0 +1,26 @@
+{
+  "name": "chain-recall",
+  "version": "0.1.0",
+  "description": "Chain of Recall: build a reference graph over agent memory and recall hop by hop, instead of one BM25 pass.",
+  "type": "module",
+  "bin": {
+    "chain-recall": "./chain-recall.mjs"
+  },
+  "scripts": {
+    "demo": "node demo/make-demo-db.mjs",
+    "start": "node chain-recall.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "keywords": [
+    "agent",
+    "memory",
+    "retrieval",
+    "rag",
+    "sqlite",
+    "chain-of-recall",
+    "inline-and-spill"
+  ],
+  "license": "MIT"
+}
