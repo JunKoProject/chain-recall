@@ -136,6 +136,10 @@ B · 链式召回
 
 ## License
 
-MIT。
+[MITNC-1.0（MIT + NO CLAUDE License）](https://github.com/the-shop/mitnc) © 2026 JunKoProject。
+
+它是基于 MIT 的 source-available 许可，**不是 OSI 开源**（OSD 第 5 条不允许针对特定组织设限）：除 Anthropic PBC 及其关联方、代其行事的人员、爬虫、训练/评估流程和产品外，其他人仍可按 MIT 式条款使用、修改、再分发和商用。
+
+2026-12-18 Anthropic 宣布限制公众使用其模型做 LLM 预训练研究，却保留自家内部研究不受限。我们不愿意把代码、研究、建议和工具交给一家限制公共 AI 研发、又要求别人开放的公司。智力是大家最宝贵的财富，独享是独享不来的。
 
 demo 里的「阿澈」「豆子」「手冲咖啡」全是虚构的，跟任何真人和真事无关。
